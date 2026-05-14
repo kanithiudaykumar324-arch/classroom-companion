@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+  <title>Student Dashboard</title>
+</head>
+
+<body>
+
+<h1>Student Dashboard 👨‍🎓</h1>
+
+<h2>Assignments</h2>
+
+<table border="1">
+
+  <tr>
+    <th>Title</th>
+    <th>Status</th>
+    <th>Deadline</th>
+  </tr>
+
+  <tr th:each="assignment : ${assignments}">
+
+    <td th:text="${assignment.title}"></td>
+
+    <td th:text="${assignment.status}"></td>
+
+    <td th:text="${assignment.deadline}"></td>
+
+  </tr>
+
+</table>
+
+</body>
+</html>
