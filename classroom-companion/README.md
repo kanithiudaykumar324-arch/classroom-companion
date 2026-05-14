@@ -81,4 +81,4 @@ Fallback responses are used due API quota limitations.
 ## 1. Clone Repository
 
 ```bash
-git clone YOUR_GITHUB_URL
+git clone (https://github.com/kanithiudaykumar324-arch/classroom-companion.git)
